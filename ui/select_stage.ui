@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>859</width>
+    <height>431</height>
+   </rect>
+  </property>
+  <property name="font">
+   <font>
+    <pointsize>12</pointsize>
+    <weight>75</weight>
+    <bold>true</bold>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>Aşama Seçimi</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="title_label">
+    <property name="geometry">
+     <rect>
+      <x>240</x>
+      <y>30</y>
+      <width>400</width>
+      <height>80</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>32</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>AŞAMA SEÇ</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QWidget" name="horizontalLayoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>130</y>
+      <width>781</width>
+      <height>201</height>
+     </rect>
+    </property>
+    <layout class="QHBoxLayout" name="horizontalLayout">
+     <item>
+      <widget class="QPushButton" name="stage1_button">
+       <property name="minimumSize">
+        <size>
+         <width>180</width>
+         <height>120</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string>background-color: #ff6666; border-radius: 15px; font-size: 16px;</string>
+       </property>
+       <property name="text">
+        <string>AŞAMA 1</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="stage2_button">
+       <property name="minimumSize">
+        <size>
+         <width>180</width>
+         <height>120</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string>background-color: #66ccff; border-radius: 15px; font-size: 16px;</string>
+       </property>
+       <property name="text">
+        <string>AŞAMA 2</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="stage3_button">
+       <property name="minimumSize">
+        <size>
+         <width>180</width>
+         <height>120</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string>background-color: #99ff99; border-radius: 15px; font-size: 16px;</string>
+       </property>
+       <property name="text">
+        <string>AŞAMA 3</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>859</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
