@@ -36,7 +36,7 @@ class Camera:
             self.initialized = True
             self.status = False
             self.cap = cv2.VideoCapture(0)
-            cv2.flip(1)
+            #cv2.flip(1)
 
     def get_frame(self):
         ret, frame = self.cap.read()
